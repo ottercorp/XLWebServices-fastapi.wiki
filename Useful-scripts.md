@@ -2,7 +2,7 @@ All scripts are tested under `python` shell.
 
 ## Upload Plugin Translations
 
-```
+```py
 from app.utils.crowdin import Crowdin
 from app.utils.redis import Redis
 import json
@@ -20,7 +20,7 @@ c.load_translations()
 
 ## Load Custom Plugin Repo
 
-```
+```py
 from app.utils.tasks import regen_pluginmaster
 rengen_pluginmaster(repo_url='<plugin_repo_url>')
 ```
